@@ -1,0 +1,57 @@
+{
+  "name": "mermaid-tool",
+  "version": "1.0.0",
+  "description": "🎨 Mermaid 流程图转换工具 - 支持多种格式和尺寸输出",
+  "main": "advanced_convert.js",
+  "scripts": {
+    "convert": "node advanced_convert.js",
+    "convert:file": "node advanced_convert.js my_flowchart.mmd",
+    "convert:batch": "node batch_convert.js",
+    "convert:smart": "node smart_convert.js",
+    "convert:large": "node fixedWidth_convert.js",
+    "convert:svg": "node svg_convert.js",
+    "batch": "node batch_convert.js",
+    "smart": "node smart_convert.js",
+    "fixedWidth": "node fixedWidth_convert.js",
+    "svg": "node svg_convert.js",
+    "install-cli": "npm install -g @mermaid-js/mermaid-cli",
+    "postinstall": "npm run install-cli",
+    "start": "node advanced_convert.js",
+    "help": "echo '使用方法: npm run convert [文件名] 或 node advanced_convert.js [文件名]'",
+    "setup": "npm install && npm run install-cli",
+    "test": "mmdc --version"
+  },
+  "dependencies": {
+    "@mermaid-js/mermaid-cli": "^11.0.0"
+  },
+  "devDependencies": {},
+  "keywords": [
+    "mermaid", 
+    "flowchart", 
+    "diagram", 
+    "converter", 
+    "png", 
+    "svg", 
+    "pdf",
+    "cli",
+    "tool"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/mermaid-tool.git"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "files": [
+    "advanced_convert.js",
+    "batch_convert.js",
+    "smart_convert.js",
+    "fixedWidth_convert.js",
+    "svg_convert.js",
+    "README.md",
+    "my_flowchart.mmd"
+  ]
+} 
