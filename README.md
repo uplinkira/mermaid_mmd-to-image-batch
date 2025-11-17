@@ -41,10 +41,11 @@ Ensure Node.js (version $\ge$ 16) is installed.
 For maximum PNG format conversion success, use these terminals:
 
 | Success Rate | Terminal Environment | Applicable Users | Advantage |
-| :--- | :--- | :--- | :--- | :--- |
+| :---: | :---: | :---: | :---: |
 | 95% | PowerShell | Windows | Native, full permissions |
 | 90% | WSL (Windows Subsystem for Linux) | Cross-Platform | Linux-like experience |
 | 80% | Git Bash | Cross-Platform | General use |
+
 
 ### 3\. Execution
 
